@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Animal Medical Store</title>
+
+<style>
+
+body{
+font-family:Arial;
+text-align:center;
+background:#f2f2f2;
+}
+
+h1{
+color:green;
+}
+
+table{
+margin:auto;
+border-collapse:collapse;
+width:80%;
+background:white;
+}
+
+th,td{
+border:1px solid #ccc;
+padding:10px;
+}
+
+th{
+background:green;
+color:white;
+}
+
+input{
+padding:10px;
+margin:15px;
+width:250px;
+}
+
+.btn{
+padding:10px 20px;
+background:green;
+color:white;
+text-decoration:none;
+margin:5px;
+display:inline-block;
+}
+
+</style>
+
+<script>
+
+function searchMedicine(){
+
+let input=document.getElementById("search").value.toLowerCase();
+
+let rows=document.querySelectorAll("#medTable tr");
+
+rows.forEach(function(row){
+
+let text=row.innerText.toLowerCase();
+
+row.style.display=text.includes(input)?"":"none";
+
+});
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<h1>Animal Medical Store</h1>
+
+<p>Veterinary Medicines for Cow, Goat, Dog & Poultry</p>
+
+<a class="btn" href="tel:9651222940">📞 Call Order</a>
+
+<a class="btn" href="https://wa.me/919651222940">💬 WhatsApp Order</a>
+
+<br>
+
+<input type="text" id="search" onkeyup="searchMedicine()" placeholder="Search Animal Medicine">
+
+<h2>Animal Medicines List</h2>
+
+<table>
+
+<tr>
+<th>Medicine</th>
+<th>Use</th>
+<th>Price</th>
+</tr>
+
+<tbody id="medTable">
+
+<tr><td>Albendazole Bolus</td><td>Deworming</td><td>₹45</td></tr>
+<tr><td>Ivermectin Injection</td><td>Parasites</td><td>₹120</td></tr>
+<tr><td>Oxytetracycline</td><td>Infection</td><td>₹150</td></tr>
+<tr><td>Meloxicam Injection</td><td>Pain relief</td><td>₹90</td></tr>
+<tr><td>Calcium Syrup</td><td>Bone strength</td><td>₹180</td></tr>
+<tr><td>Vitamin AD3E</td><td>Vitamin supplement</td><td>₹110</td></tr>
+<tr><td>Levamisole Bolus</td><td>Deworming</td><td>₹50</td></tr>
+<tr><td>Enrofloxacin</td><td>Antibiotic</td><td>₹160</td></tr>
+<tr><td>Butox Liquid</td><td>Tick control</td><td>₹300</td></tr>
+<tr><td>Mineral Mixture</td><td>Nutrition</td><td>₹250</td></tr>
+<tr><td>Tetracycline Bolus</td><td>Infection</td><td>₹70</td></tr>
+<tr><td>Dexamethasone</td><td>Anti inflammatory</td><td>₹95</td></tr>
+<tr><td>Closantel Injection</td><td>Liver fluke</td><td>₹210</td></tr>
+<tr><td>Ketoprofen</td><td>Pain relief</td><td>₹140</td></tr>
+<tr><td>Multivitamin Liquid</td><td>Animal health</td><td>₹200</td></tr>
+
+</tbody>
+
+</table>
+
+<br><br>
+
+<h2>💳 UPI Payment</h2>
+
+<a href="upi://pay?pa=9651222940@upi&pn=Animal Medical Store&cu=INR">
+
+<button style="padding:15px;background:green;color:white;border:none;">
+Pay via UPI
+</button>
+
+</a>
+
+</body>
+</html>
